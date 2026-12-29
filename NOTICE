@@ -1,0 +1,27 @@
+Dadanx for Herdr
+Copyright (c) 2026 Kevin Christianto, MIT License (LICENSE)
+
+These parts are the work of others, under their own licenses:
+
+Herdr Glass (https://github.com/noah4520/herdr-glass)
+Copyright (c) 2026 Noah Chen, MIT License (licenses/Herdr-Glass-MIT.txt)
+- herdr-app/mods/herdr-glass-agents, -bg, -chrome, -pane, -spaces, -tabs and -toast,
+  most of them changed here to support Dadanx and the three layouts.
+- herdr-app/layouts/dadanx-glass.json, liquid-glass.json and liquid-dock.json started
+  from its herdr-glass layout.
+
+Herdr app (https://github.com/herdrdev/herdr-app)
+Apache License 2.0 (licenses/Herdr-Apache-2.0.txt)
+- The Herdr Glass mods agents, chrome, pane, spaces, tabs and toast are derived from
+  Herdr's own mods (version 0.1.18).
+- herdr-app/mods/liquid-dock/menu.js holds items and helper code of Herdr's menu mod.
+
+Lucide icons (https://lucide.dev), ISC License (licenses/Lucide-ISC.txt)
+- Icons in the herdr-glass-* mods.
+
+Inter (https://github.com/rsms/inter), SIL Open Font License 1.1
+(herdr-app/mods/liquid-dock/fonts/LICENSE-Inter.txt)
+- herdr-app/mods/liquid-dock/fonts/Inter.ttf
+
+This is a personal, community project. It is not affiliated with or endorsed by Herdr,
+Anthropic or Apple.
