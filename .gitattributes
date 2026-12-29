@@ -1,0 +1,2 @@
+# WSL runs this script: Windows line ends would break its first line
+dadanx/wsl/bash text eol=lf

@@ -7,6 +7,7 @@ Herdr Glass (https://github.com/noah4520/herdr-glass)
 Copyright (c) 2026 Noah Chen, MIT License (licenses/Herdr-Glass-MIT.txt)
 - herdr-app/mods/herdr-glass-agents, -bg, -chrome, -pane, -spaces, -tabs and -toast,
   most of them changed here to support Dadanx and the three layouts.
+- herdr-app/themes/herdr-glass.json and herdr-app/backgrounds/Violet.jpg.
 - herdr-app/layouts/dadanx-glass.json, liquid-glass.json and liquid-dock.json started
   from its herdr-glass layout.
 
