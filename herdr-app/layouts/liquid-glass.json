@@ -1,0 +1,265 @@
+{
+  "id": "root",
+  "title": "Liquid Glass",
+  "type": "row",
+  "preview": "layouts/liquid-glass.svg",
+  "titlebar": "none",
+  "traffic_lights": [
+    26,
+    26
+  ],
+  "theme": "herdr-glass",
+  "ui_font": "Geist",
+  "colors": {
+    "canvas": "#00000000",
+    "chrome": "#00000000",
+    "background": "#0b0e1700",
+    "surface": "#1c2233f5",
+    "raised": "#ffffff1f",
+    "hover": "#ffffff1f",
+    "selected": "#ffffff24",
+    "border": "#ffffff26",
+    "input": "#ffffff40",
+    "foreground": "#ffffff",
+    "muted": "#ffffff8c",
+    "dim": "#ffffff8c",
+    "accent": "#8fd0ff",
+    "accent_foreground": "#06121f",
+    "working": "#ffd479",
+    "blocked": "#ffa3a3",
+    "done": "#8ff0ac",
+    "idle": "#ffffffb8",
+    "popover": "#1a2032f2"
+  },
+  "font": "MesloLGM Nerd Font Mono",
+  "font_size": 14,
+  "font_weight": 400,
+  "terminal_line_height": 1.12,
+  "background": {
+    "image": "backgrounds/Silk Dunes Night.jpg",
+    "fit": "cover"
+  },
+  "terminal_padding": [
+    18,
+    8
+  ],
+  "terminal_opacity": 0,
+  "padding": [
+    0,
+    7
+  ],
+  "gap": 0,
+  "toast": "herdr-glass-toast",
+  "floating": [
+    {
+      "id": "dadanx-keys",
+      "edge": "bottom",
+      "align": "end",
+      "content": {
+        "mod": "dadanx",
+        "props": {
+          "keys": true
+        }
+      }
+    }
+  ],
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "size": {
+        "px": 300
+      },
+      "min": 76,
+      "max": 480,
+      "padding": [
+        14,
+        7
+      ],
+      "children": [
+        {
+          "id": "sidebar-glass",
+          "type": "column",
+          "radius": 26,
+          "shadow": "lg",
+          "resizable": false,
+          "children": [
+            {
+              "id": "dadanx",
+              "type": "block",
+              "size": {
+                "px": 88
+              },
+              "window_drag": true,
+              "content": {
+                "mod": "dadanx",
+                "props": {
+                  "liquid": true
+                }
+              }
+            },
+            {
+              "id": "projects",
+              "type": "block",
+              "content": {
+                "mod": "herdr-glass-spaces",
+                "props": {
+                  "projects": true,
+                  "liquid": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "type": "column",
+      "resizable": false,
+      "children": [
+        {
+          "id": "top",
+          "type": "block",
+          "size": {
+            "px": 72
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "herdr-glass-tabs",
+            "props": {
+              "liquid": true,
+              "solid": 0
+            }
+          }
+        },
+        {
+          "id": "work",
+          "type": "row",
+          "children": [
+            {
+              "id": "center",
+              "type": "column",
+              "padding": [
+                0,
+                7
+              ],
+              "resizable": false,
+              "children": [
+                {
+                  "id": "main",
+                  "type": "block",
+                  "radius": 26,
+                  "content": {
+                    "tab": "active",
+                    "pane": {
+                      "gap": 14,
+                      "radius": 26,
+                      "background": "#00000000",
+                      "lone": true,
+                      "header": {
+                        "content": {
+                          "mod": "herdr-glass-pane",
+                          "props": {
+                            "liquid": true
+                          }
+                        },
+                        "height": 42,
+                        "position": "top",
+                        "reveal": "always"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "floor",
+                  "type": "row",
+                  "size": {
+                    "px": 14
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "hidden": true,
+              "size": {
+                "px": 354
+              },
+              "min": 290,
+              "max": 900,
+              "padding": [
+                0,
+                7
+              ],
+              "resizable": false,
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "active": "files",
+                  "header": {
+                    "content": {
+                      "mod": "herdr-glass-pane",
+                      "props": {
+                        "panel": true
+                      }
+                    },
+                    "height": 12
+                  },
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "content": {
+                        "mod": "files",
+                        "props": {
+                          "bare": true
+                        }
+                      }
+                    },
+                    {
+                      "id": "changes",
+                      "type": "block",
+                      "content": {
+                        "mod": "changes",
+                        "props": {
+                          "bare": true
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "panel-floor",
+                  "type": "row",
+                  "size": {
+                    "px": 14
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "summary",
+              "type": "block",
+              "size": {
+                "px": 346
+              },
+              "min": 280,
+              "max": 520,
+              "content": {
+                "mod": "dadanx-summary",
+                "props": {
+                  "liquid": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

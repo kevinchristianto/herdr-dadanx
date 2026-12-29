@@ -1,0 +1,238 @@
+{
+  "id": "root",
+  "title": "Liquid Dock",
+  "type": "stack",
+  "preview": "layouts/liquid-dock.svg",
+  "titlebar": "none",
+  "theme": "liquid-dock",
+  "ui_font": "Inter",
+  "colors": {
+    "canvas": "#00000000",
+    "chrome": "#00000000",
+    "background": "#1c1c1e",
+    "surface": "#2a2a2ef7",
+    "raised": "#ffffff17",
+    "hover": "#ffffff17",
+    "selected": "#0058d0",
+    "border": "#ffffff1f",
+    "input": "#ffffff40",
+    "foreground": "#ffffff",
+    "muted": "#ffffffd9",
+    "dim": "#ffffff99",
+    "accent": "#0a84ff",
+    "accent_foreground": "#ffffff",
+    "working": "#ff9f0a",
+    "blocked": "#ff453a",
+    "done": "#30d158",
+    "idle": "#ffffff99",
+    "popover": "#2a2a2ef7"
+  },
+  "font": "MesloLGM Nerd Font Mono",
+  "font_size": 14,
+  "font_weight": 400,
+  "terminal_line_height": 1.18,
+  "background": {
+    "image": "backgrounds/Silk Dunes Night.jpg",
+    "fit": "cover"
+  },
+  "terminal_padding": [
+    12,
+    6
+  ],
+  "terminal_opacity": 0,
+  "toast": "herdr-glass-toast",
+  "floating": [
+    {
+      "id": "dadanx-keys",
+      "edge": "bottom",
+      "align": "end",
+      "content": {
+        "mod": "dadanx",
+        "props": {
+          "keys": true
+        }
+      }
+    }
+  ],
+  "children": [
+    {
+      "id": "desk",
+      "type": "row",
+      "resizable": false,
+      "children": [
+        {
+          "id": "summary",
+          "type": "block",
+          "size": {
+            "px": 354
+          },
+          "content": {
+            "mod": "dadanx-summary",
+            "props": {
+              "dock": true
+            }
+          },
+          "window_drag": true
+        },
+        {
+          "id": "stage",
+          "type": "column",
+          "resizable": false,
+          "children": [
+            {
+              "id": "window",
+              "type": "row",
+              "resizable": false,
+              "children": [
+                {
+                  "id": "content",
+                  "type": "column",
+                  "resizable": false,
+                  "children": [
+                    {
+                      "id": "top",
+                      "type": "block",
+                      "content": {
+                        "mod": "herdr-glass-tabs",
+                        "props": {
+                          "liquid": true,
+                          "dock": true,
+                          "opacity": 30,
+                          "layout": {
+                            "size": "small",
+                            "names": "hover",
+                            "dock": "bottom",
+                            "terminal": 60,
+                            "corners": 24,
+                            "summary": "left"
+                          }
+                        }
+                      },
+                      "size": {
+                        "px": 52
+                      },
+                      "window_drag": true
+                    },
+                    {
+                      "id": "body",
+                      "type": "row",
+                      "gap": 8,
+                      "padding": [
+                        4,
+                        8
+                      ],
+                      "resizable": false,
+                      "children": [
+                        {
+                          "id": "main",
+                          "type": "block",
+                          "content": {
+                            "tab": "active",
+                            "pane": {
+                              "gap": 8,
+                              "radius": 8,
+                              "background": "#00000000",
+                              "border": {
+                                "width": 1,
+                                "color": "#ffffff1f"
+                              },
+                              "focus": {
+                                "width": 1,
+                                "color": "#0a84ff"
+                              },
+                              "lone": false,
+                              "header": {
+                                "content": {
+                                  "mod": "herdr-glass-pane",
+                                  "props": {
+                                    "dock": true
+                                  }
+                                },
+                                "height": 30,
+                                "position": "top",
+                                "reveal": "always"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "id": "panel",
+                          "type": "stack",
+                          "hidden": true,
+                          "size": {
+                            "px": 354
+                          },
+                          "min": 290,
+                          "max": 900,
+                          "radius": 10,
+                          "background": "#ffffff0d",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "active": "panel-body",
+                          "children": [
+                            {
+                              "id": "panel-body",
+                              "type": "stack",
+                              "active": "files",
+                              "children": [
+                                {
+                                  "id": "files",
+                                  "type": "block",
+                                  "content": {
+                                    "mod": "files",
+                                    "props": {
+                                      "bare": true
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "changes",
+                                  "type": "block",
+                                  "content": {
+                                    "mod": "changes",
+                                    "props": {
+                                      "bare": true
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "padding": 10
+            },
+            {
+              "id": "projects",
+              "type": "block",
+              "window_drag": true,
+              "content": {
+                "mod": "herdr-glass-spaces",
+                "props": {
+                  "dock": true
+                }
+              },
+              "size": {
+                "px": 72
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "active": "desk",
+  "header": {
+    "content": {
+      "mod": "liquid-dock"
+    },
+    "height": 0
+  },
+  "terminal_menu": "liquid-dock"
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": ["Bash(dadanx)", "Bash(dadanx *)"],
+    "deny": ["Edit", "Write", "NotebookEdit"]
+  },
+  "claudeMdExcludes": ["**/.claude/CLAUDE.md", "**/CLAUDE.md"],
+  "autoMemoryEnabled": false
+}

@@ -1,0 +1,9 @@
+{
+  "place": "none",
+  "title": "Dadanx",
+  "palette": [
+    { "title": "Dadanx: open the chat", "command": "dadanx.open", "group": "Dadanx", "words": "orchestrator agent" },
+    { "title": "Dadanx: turn on or off", "command": "dadanx.toggle", "group": "Dadanx", "words": "orchestrator switch start stop" },
+    { "title": "Summary: show or hide", "command": "layout.toggle", "args": { "id": "summary" }, "group": "Dadanx", "words": "sidebar right cost limits milestones" }
+  ]
+}

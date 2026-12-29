@@ -1,0 +1,6 @@
+#!/bin/bash
+# The shell for Dadanx's agents in WSL: bash, but never a login shell. This user's ~/.profile
+# appends to itself on every login and takes a minute. ~/.bashrc has the same setup.
+args=()
+for a; do [ "$a" = "-l" ] || args+=("$a"); done
+exec /bin/bash "${args[@]}"
